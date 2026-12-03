@@ -503,7 +503,7 @@ router.get('/stories/sky-kings-trust', (req, res) => {
     ogType: 'article',
     pageTitle: 'Filming Sky and The King\'s Trust\'s New Programme: Braxton Studios',
     pageDescription: 'Braxton Studios provided video and photography coverage for Empowering the Next Generation, a Sky and The King\'s Trust programme for young people in news and sport.',
-    ogImage: '/images/sky-kings-trust-speakers-graded.jpg',
+    ogImage: '/images/sky-kings-trust-room-graded.jpg',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'NewsArticle',
@@ -514,7 +514,7 @@ router.get('/stories/sky-kings-trust', (req, res) => {
       author: { '@type': 'Organization', name: 'Braxton Studios', url: 'https://braxtonstudios.com' },
       publisher: { '@type': 'Organization', name: 'Braxton Studios', logo: { '@type': 'ImageObject', url: 'https://braxtonstudios.com/images/BS_transparent_2026.png' } },
       mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://braxtonstudios.com/stories/sky-kings-trust' },
-      image: 'https://braxtonstudios.com/images/sky-kings-trust-speakers-graded.jpg'
+      image: 'https://braxtonstudios.com/images/sky-kings-trust-room-graded.jpg'
     }
   });
 });
