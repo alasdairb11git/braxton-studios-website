@@ -662,6 +662,9 @@ body.light .nav-logo-light { display: block; }
   inset: 0;
   background: url('/images/bba-podcast.jpg') center/cover no-repeat;
 }
+.cs-hero-bba .cs-hero-bg {
+  filter: brightness(0.6);
+}
 .cs-hero-adum .cs-hero-bg {
   background: url('/images/adum.jpg') center top/cover no-repeat;
 }
