@@ -138,6 +138,15 @@ function breadcrumb(name, path) {
 // All stories sorted by date (newest first): homepage shows the 3 most recent
 const allStories = [
   {
+    href: '/stories/sky-kings-trust',
+    img: '/images/sky-kings-trust-room-graded.jpg',
+    alt: 'Attendees at the Sky and The King\'s Trust programme in Glasgow',
+    category: 'Events',
+    title: "Filming Sky and The King's Trust's New Programme for Young People in News and Sport",
+    date: '3 December 2026',
+    sortDate: new Date('2026-12-03')
+  },
+  {
     href: '/stories/ls-productions',
     img: '/images/edinburgh.jpg',
     alt: 'Braxton Studios Named a Trusted LS Productions Supplier',
@@ -487,6 +496,29 @@ router.get('/stories/flatwarming-screening', (req, res) => {
   });
 });
 
+router.get('/stories/sky-kings-trust', (req, res) => {
+  res.render('story-sky-kings-trust', {
+    ...defaults,
+    canonicalPath: '/stories/sky-kings-trust',
+    ogType: 'article',
+    pageTitle: 'Filming Sky and The King\'s Trust\'s New Programme: Braxton Studios',
+    pageDescription: 'Braxton Studios provided video and photography coverage for Empowering the Next Generation, a Sky and The King\'s Trust programme for young people in news and sport.',
+    ogImage: '/images/sky-kings-trust-speakers-graded.jpg',
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'NewsArticle',
+      headline: 'Filming Sky and The King\'s Trust\'s New Programme for Young People in News and Sport',
+      description: 'Braxton Studios provided video and photography coverage for Empowering the Next Generation, a Sky and The King\'s Trust programme for young people in news and sport.',
+      datePublished: '2026-12-03T00:00:00+00:00',
+      dateModified: '2026-12-03T00:00:00+00:00',
+      author: { '@type': 'Organization', name: 'Braxton Studios', url: 'https://braxtonstudios.com' },
+      publisher: { '@type': 'Organization', name: 'Braxton Studios', logo: { '@type': 'ImageObject', url: 'https://braxtonstudios.com/images/BS_transparent_2026.png' } },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://braxtonstudios.com/stories/sky-kings-trust' },
+      image: 'https://braxtonstudios.com/images/sky-kings-trust-speakers-graded.jpg'
+    }
+  });
+});
+
 router.get('/stories/ls-productions', (req, res) => {
   res.render('story-ls-productions', {
     ...defaults,
@@ -665,6 +697,7 @@ router.get('/sitemap.xml', (req, res) => {
     { loc: '/films/the-flatwarming', priority: '0.6', changefreq: 'yearly' },
     { loc: '/films/tedrad', priority: '0.6', changefreq: 'monthly' },
     { loc: '/about/alasdair-braxton', priority: '0.5', changefreq: 'yearly' },
+    { loc: '/stories/sky-kings-trust', priority: '0.7', changefreq: 'yearly' },
     { loc: '/stories/ls-productions', priority: '0.7', changefreq: 'yearly' },
     { loc: '/stories/cannes-2026', priority: '0.7', changefreq: 'yearly' },
     // { loc: '/stories/kings-trust', priority: '0.7', changefreq: 'yearly' },
@@ -694,6 +727,11 @@ ${pages.map(p => `  <url>
 
 router.get('/news-sitemap.xml', (req, res) => {
   const stories = [
+    {
+      loc: '/stories/sky-kings-trust',
+      title: 'Filming Sky and The King\'s Trust\'s New Programme for Young People in News and Sport',
+      date: '2026-12-03T00:00:00+00:00'
+    },
     {
       loc: '/stories/ls-productions',
       title: 'Braxton Studios Named a Trusted LS Productions Supplier',

@@ -1986,14 +1986,16 @@ footer {
   margin-bottom: 20px;
   transition: color 0.3s ease;
 }
-.footer-badge:hover { color: #C4429B; }
+.footer-badge a { color: inherit; transition: color 0.2s ease; }
+.footer-badge-techscaler:hover { color: #C4429B; }
+.footer-badge-kingstrust:hover { color: #CC0033; }
 .footer-badge-icon { flex-shrink: 0; }
 .footer-badge-tick {
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
   transition: stroke-dashoffset 0.5s ease;
 }
-.footer-badge:hover .footer-badge-tick { stroke-dashoffset: 0; }
+.footer-badge:hover .footer-badge-tick, .footer-badge:focus-within .footer-badge-tick { stroke-dashoffset: 0; }
 
 /* ── LEGAL PAGES ── */
 .legal-page {
@@ -3756,7 +3758,8 @@ body.light footer .footer-links a:hover { color: var(--teal); }
 body.light footer .footer-legal a { color: #555; }
 body.light footer .footer-legal a:hover { color: #0a0a0a; }
 body.light footer .footer-badge { color: #666; }
-body.light footer .footer-badge:hover { color: #C4429B; }
+body.light footer .footer-badge-techscaler:hover { color: #C4429B; }
+body.light footer .footer-badge-kingstrust:hover { color: #CC0033; }
 body.light .legal-page { background: #f5f2ed; }
 body.light .legal-title { color: #0a0a0a; }
 body.light .legal-content h2 { color: #0a0a0a; }
@@ -5892,3 +5895,14 @@ body.fk-page {
   .cs-hero { height: auto; min-height: max(360px, 50vh); }
   .cs-hero-content { padding-top: 120px; }
 }
+
+/* Story gallery grid */
+.story-gallery { padding: 0 24px 100px; }
+.story-gallery-inner { max-width: 1000px; margin: 0 auto; }
+.story-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.story-gallery-grid > * { margin: 0; aspect-ratio: 4 / 3; border-radius: 4px; overflow: hidden; }
+.story-gallery-grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.story-body a.story-link-skyup { color: #7CC8FF; text-decoration-color: currentColor; }
+body.light .story-body a.story-link-skyup { color: #2B8FD6; }
+.story-gallery-grid > .story-gallery-wide { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
+@media (max-width: 700px) { .story-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
