@@ -72,7 +72,7 @@
     .lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
     .lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
     .lb-count { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; color: #fff; opacity: 0.6; font-size: 12px; letter-spacing: 0.15em; }
-    @media (max-width: 700px) { .lb { padding: 56px 0; } .lb-img { border-radius: 0; } .lb-nav { display: none; } }
+    @media (max-width: 700px) { .lb { padding: 56px 0; } .lb-img { border-radius: 0; } .lb-nav { top: auto; bottom: 0; transform: none; } .lb-prev { left: 24px; } .lb-next { right: 24px; } .lb-count { bottom: 22px; } }
   </style>
 
   <%- include('partials/signup') %>
