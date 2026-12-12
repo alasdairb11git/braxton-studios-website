@@ -6122,3 +6122,6 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 /* Keep "What shall we" on one line */
 .contact-title { font-size: clamp(26px, 3.4vw, 46px); }
 @media (max-width: 600px) { .contact-title { font-size: clamp(24px, 8vw, 36px); } }
+
+/* Quicker switch between product looks */
+.fk-look { transition: opacity 0.2s ease; }

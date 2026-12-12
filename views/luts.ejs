@@ -12,30 +12,30 @@
   <div class="fk-layout">
     <div class="fk-media-col">
       <div class="fk-media-frame">
-        <div class="fk-look active" data-look="0" data-before="/images/bracken-before.jpg" data-after="/images/bracken-after.jpg">
-          <img src="/images/bracken-before.jpg" alt="Bracken look" class="fk-look-img">
+        <div class="fk-look active" data-look="0" data-before="/images/web/bracken-before.webp" data-after="/images/web/bracken-after.webp">
+          <img src="/images/web/bracken-before.webp" alt="Bracken look" class="fk-look-img" fetchpriority="high">
         </div>
-        <div class="fk-look" data-look="1" data-before="/images/bracken-noir-before.jpg" data-after="/images/bracken-noir-after.jpg">
-          <img src="/images/bracken-noir-before.jpg" alt="Bracken Noir look" class="fk-look-img">
+        <div class="fk-look" data-look="1" data-before="/images/web/bracken-noir-before.webp" data-after="/images/web/bracken-noir-after.webp">
+          <img src="/images/web/bracken-noir-before.webp" alt="Bracken Noir look" class="fk-look-img">
         </div>
-        <div class="fk-look" data-look="2" data-before="/images/birch-before.jpg" data-after="/images/birch-after.jpg">
-          <img src="/images/birch-before.jpg" alt="Birch look" class="fk-look-img">
+        <div class="fk-look" data-look="2" data-before="/images/web/birch-before.webp" data-after="/images/web/birch-after.webp">
+          <img src="/images/web/birch-before.webp" alt="Birch look" class="fk-look-img">
         </div>
-        <div class="fk-look" data-look="3" data-before="/images/firth-before.jpg" data-after="/images/firth-after.jpg">
-          <img src="/images/firth-before.jpg" alt="Firth look" class="fk-look-img">
+        <div class="fk-look" data-look="3" data-before="/images/web/firth-before.webp" data-after="/images/web/firth-after.webp">
+          <img src="/images/web/firth-before.webp" alt="Firth look" class="fk-look-img">
         </div>
-        <div class="fk-look" data-look="4" data-before="/images/cairn-before.jpg" data-after="/images/cairn-after.jpg">
-          <img src="/images/cairn-before.jpg" alt="Cairn look" class="fk-look-img">
+        <div class="fk-look" data-look="4" data-before="/images/web/cairn-before.webp" data-after="/images/web/cairn-after.webp">
+          <img src="/images/web/cairn-before.webp" alt="Cairn look" class="fk-look-img">
         </div>
 
         <span class="fk-look-name">Bracken</span>
 
         <div class="fk-gallery-pill">
-          <button type="button" class="fk-thumb active" data-goto="0" style="background-image:url(/images/bracken-after.jpg)" aria-label="Bracken"></button>
-          <button type="button" class="fk-thumb" data-goto="1" style="background-image:url(/images/bracken-noir-after.jpg)" aria-label="Bracken Noir"></button>
-          <button type="button" class="fk-thumb" data-goto="2" style="background-image:url(/images/birch-after.jpg)" aria-label="Birch"></button>
-          <button type="button" class="fk-thumb" data-goto="3" style="background-image:url(/images/firth-after.jpg)" aria-label="Firth"></button>
-          <button type="button" class="fk-thumb" data-goto="4" style="background-image:url(/images/cairn-after.jpg)" aria-label="Cairn"></button>
+          <button type="button" class="fk-thumb active" data-goto="0" style="background-image:url(/images/web/bracken-thumb.webp)" aria-label="Bracken"></button>
+          <button type="button" class="fk-thumb" data-goto="1" style="background-image:url(/images/web/bracken-noir-thumb.webp)" aria-label="Bracken Noir"></button>
+          <button type="button" class="fk-thumb" data-goto="2" style="background-image:url(/images/web/birch-thumb.webp)" aria-label="Birch"></button>
+          <button type="button" class="fk-thumb" data-goto="3" style="background-image:url(/images/web/firth-thumb.webp)" aria-label="Firth"></button>
+          <button type="button" class="fk-thumb" data-goto="4" style="background-image:url(/images/web/cairn-thumb.webp)" aria-label="Cairn"></button>
         </div>
 
         <button type="button" class="fk-ba-toggle" data-state="before">
@@ -96,6 +96,17 @@
         nameEl.textContent = names[i];
         applyImage();
       }
+      // Fetch and decode every look in the background so switching is instant
+      const ready = [];
+      window.addEventListener('load', () => {
+        looks.forEach((look) => [look.dataset.before, look.dataset.after].forEach((src) => {
+          const pre = new Image();
+          pre.src = src;
+          if (pre.decode) pre.decode().catch(() => {});
+          ready.push(pre);
+        }));
+      });
+
       thumbs.forEach((thumb) => thumb.addEventListener('click', () => goTo(Number(thumb.dataset.goto))));
 
       baToggle.addEventListener('click', () => {
