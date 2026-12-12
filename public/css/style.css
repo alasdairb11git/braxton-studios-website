@@ -6080,3 +6080,37 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 /* Slightly smaller Request button */
 .nav-request-btn { padding: 8px 18px; font-size: 10px; }
 .nav-links .nav-contact-mobile a { padding: 10px 28px; font-size: 13px; }
+
+/* Request button: bigger, white with teal text and edge */
+.nav-request-btn, nav.on-light .nav-request-btn,
+.nav-links .nav-contact-mobile a, body .nav-links .nav-contact-mobile a {
+  background: #ffffff; color: #1f5c58; border: 1px solid #1f5c58; font-weight: 500;
+}
+.nav-request-btn { padding: 12px 32px; font-size: 12px; }
+.nav-links .nav-contact-mobile a { padding: 14px 44px; font-size: 15px; }
+.nav-request-btn:hover, nav.on-light .nav-request-btn:hover { background: #1f5c58; color: #ffffff; opacity: 1; }
+
+/* Request button in the site teal with white text */
+.nav-request-btn, nav.on-light .nav-request-btn,
+.nav-links .nav-contact-mobile a, body .nav-links .nav-contact-mobile a {
+  background: var(--teal); color: #ffffff; border: 1px solid var(--teal); font-weight: 500;
+}
+.nav-request-btn:hover, nav.on-light .nav-request-btn:hover { background: #4fb8ae; border-color: #4fb8ae; color: #ffffff; }
+
+/* A touch smaller */
+.nav-request-btn { padding: 10px 24px; font-size: 11px; }
+.nav-links .nav-contact-mobile a { padding: 12px 36px; font-size: 14px; }
+
+/* Slightly see-through so the teal is less bright */
+.nav-request-btn, nav.on-light .nav-request-btn,
+.nav-links .nav-contact-mobile a, body .nav-links .nav-contact-mobile a {
+  background: rgba(103,205,195,0.75); border-color: transparent;
+}
+.nav-request-btn:hover, nav.on-light .nav-request-btn:hover { background: var(--teal); border-color: transparent; }
+
+/* No border, so hover only changes the colour, never the size */
+.nav-request-btn, nav.on-light .nav-request-btn,
+.nav-links .nav-contact-mobile a, body .nav-links .nav-contact-mobile a,
+.nav-request-btn:hover, nav.on-light .nav-request-btn:hover { border: none; }
+.nav-request-btn { padding: 11px 25px; }
+.nav-links .nav-contact-mobile a { padding: 13px 37px; }
