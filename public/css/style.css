@@ -6057,3 +6057,6 @@ footer { position: relative; margin-top: -1px; }
   .footer-links .social-text { display: none; }
   .footer-links .social-icon { display: block; }
 }
+
+/* Stacked on phones: a clear gap so Contact doesn't read as part of Explore */
+@media (max-width: 600px) { footer .footer-menus { row-gap: 28px; } }
