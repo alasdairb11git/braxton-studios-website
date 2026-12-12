@@ -6114,3 +6114,11 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 .nav-request-btn:hover, nav.on-light .nav-request-btn:hover { border: none; }
 .nav-request-btn { padding: 11px 25px; }
 .nav-links .nav-contact-mobile a { padding: 13px 37px; }
+
+/* Darker Contact page header image */
+.contact-hero { background: #0a0a0a; }
+.contact-hero-img { opacity: 0.5; }
+
+/* Keep "What shall we" on one line */
+.contact-title { font-size: clamp(26px, 3.4vw, 46px); }
+@media (max-width: 600px) { .contact-title { font-size: clamp(24px, 8vw, 36px); } }
