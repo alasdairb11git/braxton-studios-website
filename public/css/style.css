@@ -6060,3 +6060,23 @@ footer { position: relative; margin-top: -1px; }
 
 /* Stacked on phones: a clear gap so Contact doesn't read as part of Explore */
 @media (max-width: 600px) { footer .footer-menus { row-gap: 28px; } }
+
+/* Square "Request" button in the header */
+.nav-request-btn {
+  display: inline-flex; align-items: center; padding: 11px 26px;
+  background: #f0ede8; color: #0a0a0a; border-radius: 0;
+  font-family: 'Graphik', 'DM Sans', sans-serif; font-size: 11px; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase;
+  transition: opacity 0.2s, background-color 0.3s, color 0.3s;
+}
+.nav-request-btn:hover { opacity: 0.82; }
+nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
+.nav-contact-mobile a { border-radius: 0; }
+@media (max-width: 900px) { .nav-request-btn { display: none; } }
+
+/* Request button in dark teal, on light and dark sections */
+.nav-request-btn, nav.on-light .nav-request-btn { background: #1f5c58; color: #f0ede8; }
+.nav-links .nav-contact-mobile a, body .nav-links .nav-contact-mobile a { background: #1f5c58; border-color: #1f5c58; color: #f0ede8; }
+
+/* Slightly smaller Request button */
+.nav-request-btn { padding: 8px 18px; font-size: 10px; }
+.nav-links .nav-contact-mobile a { padding: 10px 28px; font-size: 13px; }

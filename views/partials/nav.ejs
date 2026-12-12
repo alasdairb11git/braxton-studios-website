@@ -10,11 +10,10 @@
     <li><a href="/products">Products</a></li>
     <!-- <li><a href="/services">Services</a></li> -->
     <li><a href="/stories">Stories</a></li>
-    <li class="nav-contact-mobile"><a href="/creucast" class="nav-members-mobile-link">Members Call</a></li>
-    <li class="nav-contact-mobile"><a href="/contact">Contact</a></li>
+    <li class="nav-contact-mobile"><a href="/contact">Request</a></li>
   </ul>
   <div class="nav-right">
-    <a href="/creucast" class="nav-members-btn">Members Call</a>
+    <a href="/contact" class="nav-request-btn">Request</a>
     <button type="button" class="nav-cart-btn" id="cartTrigger" aria-label="Open cart">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
         <path d="M6 8H18L17 20H7L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
@@ -22,9 +21,7 @@
       </svg>
       <span class="nav-cart-count" id="cartCount">0</span>
     </button>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-    <span class="toggle-knob" id="toggleKnob"><img src="/images/logo-toggle.jpg" style="width:16px;height:16px;border-radius:50%;object-fit:cover;"></span>
-  </button>
+    <%# Light mode hidden for now. To bring it back, restore the theme-toggle button here (in git history) and the script in partials/cursor.ejs. %>
     <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
       <span></span><span></span><span></span>
     </button>
