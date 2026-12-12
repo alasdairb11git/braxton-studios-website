@@ -7,52 +7,75 @@
   <%- include('partials/cursor') %>
   <%- include('partials/nav') %>
 
-  <section class="contact-hero">
-    <img src="/images/banner_contact_v2.jpg" alt="Braxton Studios" class="contact-hero-img">
-    <div class="contact-hero-overlay"></div>
+  <section class="ct-hero">
+    <img src="/images/banner_contact_v2.jpg" alt="Easdale, on the west coast of Scotland" class="ct-hero-img">
+    <div class="ct-hero-text reveal">
+      <h1 class="ct-title">What shall we<br>create?</h1>
+      <p class="ct-sub">Tell us what you have in mind.</p>
+    </div>
   </section>
 
-  <section class="contact-page">
-    <div class="contact-inner">
-      <div class="contact-header reveal">
-        <h1 class="contact-title">What shall we<br><span class="contact-title-accent">create?</span></h1>
-        <p class="contact-subtitle">Tell us what you have in mind.</p>
-      </div>
+  <section class="ct-split">
+    <div class="ct-side">
+      <a href="mailto:<%= contactEmail %>" class="ct-email"><%= contactEmail %></a>
+      <p class="ct-based">We're based in Scotland, with most of our production work across Glasgow, Ayrshire and the surrounding areas. We're open to projects across the UK and beyond.</p>
+      <ul class="ct-social">
+        <li><a href="https://www.youtube.com/@braxtonstudiosofficial" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/braxtonstudios/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/company/braxtonstudios" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
 
-      <form id="contactForm" class="contact-page-form reveal reveal-delay-1">
-        <div class="contact-form-row">
-          <div class="contact-field">
-            <label class="contact-label">Name</label>
-            <input type="text" name="name" placeholder="Your name" required>
-          </div>
-          <div class="contact-field">
-            <label class="contact-label">Email</label>
-            <input type="email" name="email" placeholder="your@email.com" required>
-          </div>
+    <div class="ct-main">
+      <form id="contactForm" class="ct-form">
+        <fieldset class="ct-types">
+          <legend>What do you need?</legend>
+          <% ['Video Production', 'Commercial Photography', 'YouTube Strategy', 'Products', 'Other'].forEach(function(type) { %>
+          <label class="ct-type">
+            <input type="radio" name="projectType" value="<%= type %>" required>
+            <span><%= type %></span>
+          </label>
+          <% }) %>
+        </fieldset>
+        <div class="ct-row">
+          <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+          <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
         </div>
-        <div class="contact-field">
-          <label class="contact-label">Project Type</label>
-          <select name="projectType" required>
-            <option value="" disabled selected>Select a category</option>
-            <option value="Video Production">Video Production</option>
-            <option value="Commercial Photography">Commercial Photography</option>
-            <option value="YouTube Strategy">YouTube Strategy</option>
-            <option value="Products">Products</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-        <div class="contact-field">
-          <label class="contact-label">Message</label>
-          <textarea name="message" placeholder="Tell us about your project..." required></textarea>
-        </div>
+        <textarea name="message" placeholder="Tell us about your project" aria-label="Message" required></textarea>
         <button type="submit">Send Message</button>
         <div id="formMessage"></div>
       </form>
-
-      <div class="contact-info reveal reveal-delay-2">
-        <a href="mailto:<%= contactEmail %>" class="contact-email-link"><%= contactEmail %></a>
-      </div>
     </div>
+  </section>
+
+  <section class="ct-integrations">
+    <h2>Integrations</h2>
+    <ul>
+      <li>
+        <span>Track Club</span>
+        <p>Curated music licensing for video, from the team at Marmoset. <a href="https://www.trackclub.com/" target="_blank" rel="noopener" aria-label="Learn more about Track Club">Learn more</a></p>
+      </li>
+      <li>
+        <span>Irix Lenses</span>
+        <p>Photo and cine lenses, filters and accessories. <a href="https://irixlens.com/" target="_blank" rel="noopener" aria-label="Learn more about Irix Lenses">Learn more</a></p>
+      </li>
+      <li>
+        <span>Z Cinema</span>
+        <p>Cinema cameras and tools from RED and Nikon. <a href="https://www.reddigitalcinema.com/z-cinema" target="_blank" rel="noopener" aria-label="Learn more about Z Cinema">Learn more</a></p>
+      </li>
+      <li>
+        <span>Blackmagic Design</span>
+        <p>Cameras, DaVinci Resolve and broadcast equipment. <a href="https://www.blackmagicdesign.com/uk" target="_blank" rel="noopener" aria-label="Learn more about Blackmagic Design">Learn more</a></p>
+      </li>
+      <li>
+        <span>Unreal Engine</span>
+        <p>Real-time 3D for virtual production, animation and games. <a href="https://www.unrealengine.com/" target="_blank" rel="noopener" aria-label="Learn more about Unreal Engine">Learn more</a></p>
+      </li>
+      <li>
+        <span>Affinity</span>
+        <p>Photo editing, vector design and page layout software. <a href="https://www.affinity.studio/" target="_blank" rel="noopener" aria-label="Learn more about Affinity">Learn more</a></p>
+      </li>
+    </ul>
   </section>
 
   <%- include('partials/footer') %>
