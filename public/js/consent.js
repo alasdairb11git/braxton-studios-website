@@ -37,7 +37,7 @@
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Cookie choice');
     bar.innerHTML =
-      '<p>Can we use Google Analytics cookies to see how the site is used? <a href="/cookie-policy">Cookie Policy</a></p>' +
+      '<p>Allow Google Analytics cookies to show how the site is used? <a href="/cookie-policy">Cookie Policy</a></p>' +
       '<div><button type="button" data-choice="no">Decline</button><button type="button" data-choice="yes">Accept</button></div>';
     bar.addEventListener('click', function (e) {
       var choice = e.target.getAttribute('data-choice');

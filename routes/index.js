@@ -88,39 +88,39 @@ const siteNavigationSchema = {
 const faqs = [
   {
     q: 'What services does Braxton Studios offer?',
-    a: "We're a digital entertainment studio. We produce end-to-end YouTube content, brand and business campaigns, original short films, podcasts, and short-form content for TikTok and Instagram. Whatever the platform, we handle strategy, filming, editing, and delivery in-house."
+    a: "Braxton Studios is a digital entertainment studio, producing end-to-end YouTube content, brand and business campaigns, original short films, podcasts, and short-form content for TikTok and Instagram. Strategy, filming, editing, and delivery are all handled in-house."
   },
   {
     q: 'Who do you work with?',
-    a: "We work with creators, brands, and businesses who want cinematic content backed by real strategy, whether that's a YouTube channel, a brand campaign, or an original production. Whether you're launching a new channel, scaling an existing one, or producing a one-off campaign, we can help."
+    a: "Creators, brands, and businesses who want cinematic content backed by real strategy, whether that's a YouTube channel, a brand campaign, or an original production. That includes launching a new channel, scaling an existing one, or producing a one-off campaign."
   },
   {
     q: 'Where are you based?',
-    a: "We're based in Scotland, with most of our production work taking place across Glasgow, Ayrshire, and the surrounding areas. We're open to working on projects across the UK and beyond."
+    a: "In Scotland, with most production work taking place across Glasgow, Ayrshire, and the surrounding areas. Projects are welcome from across the UK and beyond."
   },
   {
     q: 'Do you offer YouTube strategy as a standalone service?',
-    a: 'Yes. We can provide data-driven YouTube strategy consultations covering content planning, audience growth, SEO optimisation, and algorithm-friendly formatting, even if you have your own production team in place.'
+    a: 'Yes. Data-driven YouTube strategy consultations covering content planning, audience growth, SEO optimisation, and algorithm-friendly formatting are available even if you have your own production team.'
   },
   {
     q: 'What kind of results can I expect?',
-    a: "Results vary depending on the project, but across our campaigns we've generated over 2 million organic YouTube views, 700K+ TikTok views, and 500+ leads for our clients. We focus on producing content that drives real, measurable engagement."
+    a: "Results vary depending on the project, but campaigns so far have generated over 2 million organic YouTube views, 700K+ TikTok views, and 500+ leads for clients. The focus is on content that drives real, measurable engagement."
   },
   {
     q: 'Do you produce short films and original content?',
-    a: "Absolutely. We believe in leading by example. Our original productions, like The Flatwarming and the upcoming Tedrad, showcase the same cinematic quality we bring to our client work. It's how we prove what's possible."
+    a: "Absolutely. Original productions, like The Flatwarming and the upcoming Tedrad, showcase the same cinematic quality brought to client work."
   },
   {
     q: 'How do I get started?',
-    a: `Drop us a message through the <a href="/contact" class="legal-link">contact form</a> or email us at <a href="mailto:${defaults.contactEmail}" class="legal-link">${defaults.contactEmail}</a>. Tell us a bit about your project and we'll get back to you.`
+    a: `Drop us a message through the <a href="/contact" class="legal-link">contact form</a> or email <a href="mailto:${defaults.contactEmail}" class="legal-link">${defaults.contactEmail}</a>. Tell us a bit about your project and you'll get a reply.`
   },
   {
     q: 'How much does a project cost?',
-    a: "Every project is different, so we tailor our pricing based on scope, deliverables, and timeline. Get in touch and we'll put together a proposal that works for your budget."
+    a: "Every project is different, so pricing is based on scope, deliverables, and timeline. Get in touch for a proposal that works for your budget."
   },
   {
     q: 'Can I join the Braxton Studios crew?',
-    a: `We're always open to hearing from talented filmmakers, editors, and creatives. Send your reel and a bit about yourself to <a href="mailto:${defaults.contactEmail}" class="legal-link">${defaults.contactEmail}</a> and we'll keep you on file for future projects.`
+    a: `Always open to hearing from talented filmmakers, editors, and creatives. Send your reel and a bit about yourself to <a href="mailto:${defaults.contactEmail}" class="legal-link">${defaults.contactEmail}</a> to be kept on file for future projects.`
   }
 ];
 
@@ -209,7 +209,7 @@ router.get('/', (req, res) => {
     ...defaults,
     canonicalPath: '/',
     pageTitle: 'Braxton Studios: Scotland\'s Digital Entertainment Studio',
-    pageDescription: 'Braxton Studios is a specialist YouTube production company based in Scotland. We pair cinematic production with data-driven strategy for creators, brands, and businesses.',
+    pageDescription: 'Braxton Studios is a specialist YouTube production company based in Scotland. Cinematic production paired with data-driven strategy for creators, brands, and businesses.',
     ogImage: '/images/favicon.jpg',
     schemas: [businessSchema, websiteSchema, siteNavigationSchema],
     stories: allStories.slice(0, 3)
@@ -572,7 +572,7 @@ router.get('/contact', (req, res) => {
     ...defaults,
     canonicalPath: '/contact',
     pageTitle: 'Contact: Braxton Studios',
-    pageDescription: 'Get in touch with Braxton Studios. Tell us about your project and we\'ll get back to you within 24 hours.',
+    pageDescription: 'Get in touch with Braxton Studios. Tell us about your project and get a reply within 24 hours.',
     ogImage: '/images/favicon.jpg',
     schema: breadcrumb('Contact', '/contact')
   });
