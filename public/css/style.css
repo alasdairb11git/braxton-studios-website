@@ -5906,3 +5906,26 @@ body.fk-page {
 body.light .story-body a.story-link-skyup { color: #2B8FD6; }
 .story-gallery-grid > .story-gallery-wide { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
 @media (max-width: 700px) { .story-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ===== No decorative lines or dashes, site-wide =====
+   Controls (menu icon, sliders, arrows, form fields, link underlines) are left alone. */
+.testimonials-eyebrow::before, .cs-content-eyebrow::before, .fn-vision-eyebrow::before,
+.fn-cta-eyebrow::before, .ft-watch-eyebrow::before, .ft-gallery-eyebrow::before,
+.about-eyebrow::before, .services-section-strategy::before,
+.scroll-line, .fn-scroll-line, .ft-scroll-line, .fn-stat-divider, .fn-cta-divider { display: none !important; }
+
+.section-header, .project-grid, .project-card, .partner-cell, .testimonial-author, .cs-stats, .cs-stat,
+.cs-content-right, .cc-roles-header, .cc-benefit, .cc-apply-details, .ft-ticket-inner, .ft-gallery-header,
+.ft-bts-right, .about-body, .stat, .about-contact-link, footer, .faq-item, .marquee, .signup-section,
+.audit-step, .fieldkit-spec-row, .cart-drawer-header, .cart-item, .cart-drawer-footer, .split-left,
+.story-quote, .story-badge-inner, .services-tier-list li, .pitch-fact, .pitch-character,
+.creucast-faq-item, .floating-header-back, .fk-meta-row, .fieldkit-hero-meta div {
+  border-top-width: 0 !important;
+  border-right-width: 0 !important;
+  border-bottom-width: 0 !important;
+  border-left-width: 0 !important;
+}
+.story-quote, .fieldkit-hero-meta div, .floating-header-back { padding-left: 0 !important; }
+
+.legal-content ul li::before { width: 6px; height: 6px; top: 0.65em; }
+.creucast-conditions-list li::before { width: 6px; height: 6px; top: 9px; }

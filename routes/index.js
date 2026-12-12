@@ -311,7 +311,7 @@ router.get('/films/tedrad', (req, res) => {
     ...defaults,
     canonicalPath: '/films/tedrad',
     pageTitle: 'Tedrad, In Development: Braxton Studios',
-    pageDescription: 'Tedrad is a short film in development by Braxton Studios, filming in Ayrshire and Glasgow, April–May 2026.',
+    pageDescription: 'Tedrad is a short film in development by Braxton Studios, filming in Ayrshire and Glasgow, April to May 2026.',
     ogImage: '/images/favicon.jpg'
   });
 });

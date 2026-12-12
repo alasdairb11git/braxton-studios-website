@@ -198,3 +198,7 @@
   .fs-top, .fs-hero, .fs-section, .fs-foot { padding-left: 16px; padding-right: 16px; }
   .fs-play { width: 68px; height: 68px; }
 }
+
+/* No decorative lines */
+.fs-section, .fs-facts { border-top: 0; }
+.fs-open a { border-bottom: 0; text-decoration: underline; text-underline-offset: 4px; }
