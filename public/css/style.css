@@ -6125,3 +6125,13 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 
 /* Quicker switch between product looks */
 .fk-look { transition: opacity 0.2s ease; }
+
+/* Tighter, even spacing between headings and the text under them */
+.cs-content-right { padding-top: 0; border-top: 0; }
+@media (max-width: 900px) {
+  .cs-content-inner { gap: 20px; }
+  .cs-content-right { padding-top: 0; }
+}
+.pitch-characters-grid { margin-top: 0; }
+.faq-list { margin-top: 12px; }
+.legal-title + .legal-updated { margin-top: 8px; }
