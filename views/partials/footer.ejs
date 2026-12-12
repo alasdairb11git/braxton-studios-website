@@ -1,5 +1,5 @@
-<%# The larger footer (name, line and menus) is used on the homepage, Stories and every story %>
-<% const studioFooter = typeof canonicalPath !== 'undefined' && (canonicalPath === '/' || canonicalPath === '/stories' || canonicalPath.indexOf('/stories/') === 0); %>
+<%# The larger footer (name, line and menus): homepage, plus Stories, Films and Showcases with their pages %>
+<% const studioFooter = typeof canonicalPath !== 'undefined' && (canonicalPath === '/' || ['stories', 'films', 'showcases'].indexOf(canonicalPath.split('/')[1]) !== -1); %>
 <footer>
   <% if (studioFooter) { %><%- include('footer-home') %><% } %>
   <div class="footer-links">
