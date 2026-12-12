@@ -112,7 +112,7 @@ const faqs = [
   },
   {
     q: 'How do I get started?',
-    a: `Drop us a message through the <a href="/#about" class="legal-link">contact form</a> or email us at <a href="mailto:${defaults.contactEmail}" class="legal-link">${defaults.contactEmail}</a>. Tell us a bit about your project and we'll get back to you.`
+    a: `Drop us a message through the <a href="/contact" class="legal-link">contact form</a> or email us at <a href="mailto:${defaults.contactEmail}" class="legal-link">${defaults.contactEmail}</a>. Tell us a bit about your project and we'll get back to you.`
   },
   {
     q: 'How much does a project cost?',

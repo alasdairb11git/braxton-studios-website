@@ -5964,25 +5964,8 @@ nav.on-light .theme-toggle:hover, nav.on-dark .theme-toggle:hover { border-color
 .floating-header.on-light .floating-header-cart,
 .floating-header.on-light .currency-switch-btn { color: #0a0a0a; }
 
-/* Who We Are heading sits on two lines on desktop */
-@media (min-width: 901px) { .about-heading { font-size: clamp(30px, 3vw, 44px); } }
-
-/* Separator under "Based in Scotland" */
-.about-sep { width: 100%; max-width: 720px; height: 1px; margin: 40px auto 0; background: rgba(10,10,10,0.18); }
-#about.page-section { min-height: 0; }
 /* Closes the hairline seam above the footer */
 footer { position: relative; margin-top: -1px; }
-
-/* Who We Are: name with a line under it, the line matching the width of the name */
-#about .about-inner { padding: 96px 24px; text-align: center; }
-.about-mark { display: inline-block; max-width: 100%; }
-.about-wordmark {
-  font-family: 'Moderniz', 'Bebas Neue', sans-serif;
-  font-size: clamp(18px, 3vw, 38px);
-  font-weight: 400; line-height: 1.2; text-transform: uppercase;
-  letter-spacing: 0.22em; padding-left: 0.22em; color: #0a0a0a; white-space: nowrap;
-}
-.about-mark .about-sep { max-width: none; margin-top: 22px; }
 
 /* Integrations on the darker white, in both themes */
 #partners, body.light #partners { background: #e6e3dd; color: #0a0a0a; }
@@ -5991,38 +5974,44 @@ footer { position: relative; margin-top: -1px; }
 #partners .partner-logo { color: rgba(10,10,10,0.42); }
 #partners .partner-cell:hover .partner-logo { color: rgba(10,10,10,0.75); }
 #partners .partner-cell { min-height: 140px; }
-#about.page-section { position: relative; margin-top: -1px; }
 
-/* Homepage "Explore" menu under the name */
-.about-nav { margin: 36px auto 0; max-width: 420px; }
-.about-nav summary {
-  display: inline-flex; align-items: center; gap: 14px; list-style: none; cursor: pointer;
-  padding: 14px 30px; border-radius: 0; background: #0a0a0a; color: #f0ede8;
-  font-family: 'Graphik', 'DM Sans', sans-serif; font-size: 12px; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase;
+/* Homepage footer: name, line, then the Explore and Contact menus */
+.footer-home { width: 100%; max-width: 620px; text-align: center; margin-bottom: 16px; }
+.about-mark { display: inline-block; max-width: 100%; }
+.about-wordmark {
+  font-family: 'Moderniz', 'Bebas Neue', sans-serif;
+  font-size: clamp(18px, 2.2vw, 28px);
+  font-weight: 400; line-height: 1.2; text-transform: uppercase;
+  letter-spacing: 0.22em; padding-left: 0.22em; color: #0a0a0a; white-space: nowrap;
 }
-.about-nav summary::-webkit-details-marker { display: none; }
-.about-nav summary:focus-visible { outline: 2px solid #0a0a0a; outline-offset: 3px; }
-.about-nav ul { list-style: none; display: grid; gap: 8px; margin-top: 20px; text-align: left; }
-.about-nav li a {
+.about-sep { height: 1px; margin-top: 18px; background: rgba(10,10,10,0.18); }
+.footer-menus { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; margin-top: 24px; }
+.about-nav summary, .about-nav li a {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  padding: 18px 22px; background: #f0ede8; color: #0a0a0a;
-  font-family: 'Graphik', 'DM Sans', sans-serif; font-size: 14px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 15px 20px; background: #e6e3dd; color: #0a0a0a; text-align: left;
+  font-family: 'Graphik', 'DM Sans', sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase;
   transition: background 0.2s, color 0.2s;
 }
-.about-nav li a:hover, .about-nav li a:focus-visible { background: #0a0a0a; color: #f0ede8; }
+.about-nav summary { list-style: none; cursor: pointer; }
+.about-nav summary::-webkit-details-marker { display: none; }
+.about-nav summary:focus-visible { outline: 2px solid #0a0a0a; outline-offset: 3px; }
+.about-nav summary:hover, .about-nav li a:hover, .about-nav li a:focus-visible { background: #0a0a0a; color: #f0ede8; }
+.about-nav ul { list-style: none; display: grid; gap: 8px; margin-top: 8px; }
 .about-nav .plus { position: relative; width: 14px; height: 14px; flex-shrink: 0; transition: transform 0.25s; }
 .about-nav .plus::before, .about-nav .plus::after { content: ''; position: absolute; background: currentColor; }
 .about-nav .plus::before { left: 0; top: 6px; width: 14px; height: 2px; }
 .about-nav .plus::after { left: 6px; top: 0; width: 2px; height: 14px; }
 .about-nav[open] summary .plus { transform: rotate(45deg); }
-/* Explore looks the same as the rows under it */
-.about-nav summary {
-  display: flex; justify-content: space-between; gap: 16px; text-align: left;
-  padding: 18px 22px; background: #f0ede8; color: #0a0a0a; font-size: 14px; letter-spacing: 0.14em;
-}
-.about-nav summary:hover { background: #0a0a0a; color: #f0ede8; }
-.about-nav ul { margin-top: 8px; }
-.about-nav + .about-nav { margin-top: 8px; }
-/* Keep the two menus visibly apart: a gap between them, rows the full width */
-.about-nav + .about-nav { margin-top: 32px; }
-.about-nav ul { padding-left: 0; }
+@media (max-width: 600px) { .footer-menus { grid-template-columns: 1fr; } }
+
+/* Smaller footer name and menus */
+.footer-home { max-width: 340px; margin-bottom: 4px; }
+.about-wordmark { font-size: 13px; }
+.about-sep { margin-top: 10px; }
+.footer-menus { margin-top: 14px; gap: 6px; }
+.about-nav summary, .about-nav li a { padding: 9px 12px; gap: 10px; font-size: 10px; }
+.about-nav ul { gap: 4px; margin-top: 4px; }
+.about-nav .plus { width: 9px; height: 9px; }
+.about-nav .plus::before { top: 4px; width: 9px; height: 1px; }
+.about-nav .plus::after { left: 4px; width: 1px; height: 9px; }
+@media (max-width: 600px) { .footer-home { max-width: 240px; } }

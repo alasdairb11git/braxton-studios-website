@@ -1,4 +1,5 @@
 <footer>
+  <% if (typeof canonicalPath !== 'undefined' && canonicalPath === '/') { %><%- include('footer-home') %><% } %>
   <div class="footer-links">
     <a href="https://www.youtube.com/@braxtonstudiosofficial" target="_blank">YouTube</a>
     <a href="https://www.instagram.com/braxtonstudios/" target="_blank">Instagram</a>
