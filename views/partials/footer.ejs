@@ -9,12 +9,12 @@
     <a href="/privacy-policy">Privacy Policy</a>
     <a href="/cookie-policy">Cookie Policy</a>
     <a href="/terms-and-conditions">Terms &amp; Conditions</a>
-    <a href="/contact">Contact</a>
+    <% if (typeof canonicalPath === 'undefined' || canonicalPath !== '/') { %><a href="/contact">Contact</a><% } %>
   </div>
   <div class="footer-badge">
     <svg class="footer-badge-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
-      <path class="footer-badge-tick" d="M7.5 12.5L10.5 15.5L16.5 9" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+      <path class="footer-badge-tick" d="M7.5 12.5L10.5 15.5L16.5 9" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
     </svg>
     <span>Backed by <a class="footer-badge-techscaler" href="https://www.techscaler.co.uk/" target="_blank" rel="noopener">Techscaler</a> and <a class="footer-badge-kingstrust" href="https://www.kingstrust.org.uk/" target="_blank" rel="noopener">King&rsquo;s Trust</a></span>
   </div>  <p class="footer-copy">&copy; <%= year %> Braxton Studios</p>

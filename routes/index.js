@@ -296,13 +296,15 @@ router.get('/showcases/archerfield', (req, res) => {
   });
 });
 
+// Hidden for now: founder page (route kept for preview, noindex)
 router.get('/about/alasdair-braxton', (req, res) => {
   res.render('founder-ab', {
     ...defaults,
     canonicalPath: '/about/alasdair-braxton',
     pageTitle: 'Alasdair Braxton: Founder, Braxton Studios',
     pageDescription: 'Alasdair Braxton is the founder of Braxton Studios, a filmmaker and producer building a creator-led media network from Scotland.',
-    ogImage: '/images/ab-easdale.jpg'
+    ogImage: '/images/ab-easdale.jpg',
+    noindex: true
   });
 });
 
@@ -696,7 +698,7 @@ router.get('/sitemap.xml', (req, res) => {
     { loc: '/showcases/archerfield', priority: '0.6', changefreq: 'yearly' },
     { loc: '/films/the-flatwarming', priority: '0.6', changefreq: 'yearly' },
     { loc: '/films/tedrad', priority: '0.6', changefreq: 'monthly' },
-    { loc: '/about/alasdair-braxton', priority: '0.5', changefreq: 'yearly' },
+    // { loc: '/about/alasdair-braxton', priority: '0.5', changefreq: 'yearly' },
     { loc: '/stories/sky-kings-trust', priority: '0.7', changefreq: 'yearly' },
     { loc: '/stories/ls-productions', priority: '0.7', changefreq: 'yearly' },
     { loc: '/stories/cannes-2026', priority: '0.7', changefreq: 'yearly' },
