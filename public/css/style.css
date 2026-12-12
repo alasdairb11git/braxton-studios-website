@@ -6135,3 +6135,18 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 .pitch-characters-grid { margin-top: 0; }
 .faq-list { margin-top: 12px; }
 .legal-title + .legal-updated { margin-top: 8px; }
+
+/* The Flatwarming: deep green info section with the description */
+.ft-ticket { background: #0d241f; }
+.ft-ticket-desc {
+  font-family: 'Graphik', 'DM Sans', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(240,237,232,0.85);
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 64px 0 16px;
+}
+.ft-ticket-label { color: rgba(240,237,232,0.55); }
+@media (max-width: 600px) { .ft-ticket-desc { font-size: 15px; padding: 44px 8px 8px; } }
