@@ -6150,3 +6150,9 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 }
 .ft-ticket-label { color: rgba(240,237,232,0.55); }
 @media (max-width: 600px) { .ft-ticket-desc { font-size: 15px; padding: 44px 8px 8px; } }
+
+/* Tedrad: close the gap between The Story and Filming Locations */
+.cc-narrative .cc-narrative-inner { padding-bottom: 0; }
+.cc-narrative + .cc-locations { padding-top: 64px; }
+.cc-narrative + .cc-locations .cs-content-heading { margin-top: 0; }
+@media (max-width: 900px) { .cc-narrative + .cc-locations { padding-top: 48px; } }
