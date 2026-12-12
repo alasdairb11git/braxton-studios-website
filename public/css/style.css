@@ -5929,3 +5929,45 @@ body.light .story-body a.story-link-skyup { color: #2B8FD6; }
 
 .legal-content ul li::before { width: 6px; height: 6px; top: 0.65em; }
 .creucast-conditions-list li::before { width: 6px; height: 6px; top: 9px; }
+
+/* ===== Header matches the section behind it (set by header-tint.js) ===== */
+.nav-bg { transition: opacity 0.4s, background-color 0.3s; }
+nav .nav-links a, nav .nav-cart-btn, nav .nav-hamburger span, nav .theme-toggle { transition: color 0.3s, background-color 0.3s, border-color 0.3s, transform 0.3s, opacity 0.3s; }
+nav.on-light .nav-bg, nav.on-dark .nav-bg { background: var(--nav-tint); }
+
+nav.on-light .nav-logo-default { display: none; }
+nav.on-light .nav-logo-light { display: block; }
+nav.on-light .nav-cart-btn { color: #0a0a0a; border-color: rgba(0,0,0,0.2); }
+nav.on-light .theme-toggle { border-color: rgba(0,0,0,0.2); }
+nav.on-light .toggle-knob { background: #0a0a0a; }
+nav.on-light .nav-members-btn { color: #9c7415; border-color: rgba(227,179,65,0.5); }
+nav.on-light .nav-hamburger span { background: #0a0a0a; }
+
+nav.on-dark .nav-logo-default { display: block; }
+nav.on-dark .nav-logo-light { display: none; }
+nav.on-dark .nav-cart-btn { color: #f0ede8; border-color: rgba(240,237,232,0.25); }
+nav.on-dark .theme-toggle { border-color: rgba(240,237,232,0.25); }
+nav.on-dark .toggle-knob { background: #f0ede8; }
+nav.on-dark .nav-members-btn { color: #E3B341; border-color: rgba(227,179,65,0.45); }
+nav.on-dark .nav-hamburger span { background: #f0ede8; }
+
+nav.on-light .nav-members-btn:hover, nav.on-dark .nav-members-btn:hover { color: #0a0a0a; border-color: #E3B341; }
+nav.on-light .nav-cart-btn:hover, nav.on-dark .nav-cart-btn:hover,
+nav.on-light .theme-toggle:hover, nav.on-dark .theme-toggle:hover { border-color: var(--teal); }
+
+/* Desktop links only: the mobile menu keeps its own theme colours */
+@media (min-width: 901px) {
+  nav.on-light .nav-links a:not(:hover) { color: #0a0a0a; }
+  nav.on-dark .nav-links a:not(:hover) { color: #f0ede8; }
+}
+
+/* Closes a half-pixel seam that showed as a line between the stats and the artist links */
+.cs-artist-links { position: relative; margin-top: -1px; }
+
+/* Product pages' floating header over white sections */
+.floating-header { transition: background-color 0.3s, border-color 0.3s; }
+.floating-header.on-light { background: var(--nav-tint); border-color: rgba(0,0,0,0.12); }
+.floating-header.on-light .floating-header-logo img { content: url('/images/BS_transparent_2026_dark.png'); }
+.floating-header.on-light .floating-header-back:not(:hover),
+.floating-header.on-light .floating-header-cart,
+.floating-header.on-light .currency-switch-btn { color: #0a0a0a; }
