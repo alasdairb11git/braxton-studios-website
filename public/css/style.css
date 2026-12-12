@@ -6049,3 +6049,11 @@ footer { position: relative; margin-top: -1px; }
   footer:has(.footer-home) .footer-legal { justify-content: flex-start; flex-wrap: wrap; row-gap: 12px; }
   footer:has(.footer-home) .footer-badge { margin-bottom: 0; }
 }
+
+/* Social links: words on desktop, icons on phones */
+.footer-links .social-icon { display: none; }
+@media (max-width: 900px) {
+  .footer-links { gap: 24px; }
+  .footer-links .social-text { display: none; }
+  .footer-links .social-icon { display: block; }
+}
