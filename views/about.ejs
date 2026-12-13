@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/cursor') %>
+  <%- include('partials/nav') %>
+
+  <section class="au-hero">
+    <img class="au-hero-img" src="/images/web/about-hero.webp" alt="Hills at dusk in Scotland" fetchpriority="high">
+    <h1 class="au-title">About Us</h1>
+  </section>
+
+  <section class="au-text">
+    <p class="au-lead reveal">Braxton Studios is a digital entertainment studio based in Scotland, made for brands, creators and stories that deserve to be seen.</p>
+    <p class="reveal">The early idea for the studio began in 2019. Founded by Alasdair Braxton, it was formed in 2026 and began trading the same year.</p>
+    <p class="reveal">The work covers original productions, short films, brand campaigns and YouTube strategy, taking projects from strategy to screen.</p>
+    <p class="reveal">The aim is to build a space where creativity is respected and stories are told with heart.</p>
+  </section>
+
+  <section class="au-tiles">
+    <a class="au-tile reveal" href="/showcases">
+      <img src="/images/web/about-showcases.webp" alt="" loading="lazy" decoding="async">
+      <span class="au-tile-text"><span class="au-tile-title">Showcases</span><span class="au-tile-more">Explore <span aria-hidden="true">&rarr;</span></span></span>
+    </a>
+    <a class="au-tile reveal" href="/films">
+      <img src="/images/web/about-films.webp" alt="" loading="lazy" decoding="async">
+      <span class="au-tile-text"><span class="au-tile-title">Films</span><span class="au-tile-more">Explore <span aria-hidden="true">&rarr;</span></span></span>
+    </a>
+    <a class="au-tile reveal" href="/stories">
+      <img src="/images/web/about-stories.webp" alt="" loading="lazy" decoding="async">
+      <span class="au-tile-text"><span class="au-tile-title">Stories</span><span class="au-tile-more">Explore <span aria-hidden="true">&rarr;</span></span></span>
+    </a>
+    <a class="au-tile reveal" href="/contact">
+      <img src="/images/web/about-contact.webp" alt="" loading="lazy" decoding="async">
+      <span class="au-tile-text"><span class="au-tile-title">Contact</span><span class="au-tile-more">Explore <span aria-hidden="true">&rarr;</span></span></span>
+    </a>
+  </section>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/scripts') %>
+</body>
+</html>

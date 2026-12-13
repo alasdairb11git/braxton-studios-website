@@ -1,5 +1,5 @@
 <%# The larger footer (name, line and menus): homepage, plus Stories, Films and Showcases with their pages %>
-<% const studioFooter = typeof canonicalPath !== 'undefined' && (canonicalPath === '/' || ['stories', 'films', 'showcases', 'contact'].indexOf(canonicalPath.split('/')[1]) !== -1); %>
+<% const studioFooter = typeof canonicalPath !== 'undefined' && (canonicalPath === '/' || ['stories', 'films', 'showcases', 'contact', 'about'].indexOf(canonicalPath.split('/')[1]) !== -1); %>
 <footer>
   <% if (studioFooter) { %><%- include('footer-home') %><% } %>
   <div class="footer-links">
@@ -12,7 +12,8 @@
     <a href="/privacy-policy">Privacy Policy</a>
     <a href="/cookie-policy">Cookie Policy</a>
     <a href="/terms-and-conditions">Terms &amp; Conditions</a>
-    <% if (!studioFooter) { %><a href="/contact">Contact</a><% } %>
+    <% if (!studioFooter) { %><a href="/about">About</a>
+    <a href="/contact">Contact</a><% } %>
   </div>
   <div class="footer-badge">
     <svg class="footer-badge-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">

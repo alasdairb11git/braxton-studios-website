@@ -11,7 +11,7 @@ const businessSchema = {
   '@type': 'Organization',
   name: 'Braxton Studios',
   description: 'Specialist YouTube production company based in Scotland. Cinematic production paired with data-driven strategy.',
-  foundingDate: '2023',
+  foundingDate: '2026',
   founder: {
     '@type': 'Person',
     name: 'Alasdair Braxton'
@@ -293,6 +293,16 @@ router.get('/showcases/archerfield', (req, res) => {
     pageTitle: 'Archerfield: Braxton Studios',
     pageDescription: 'A paid trial for Archerfield: short-form reels across the estate, with creative direction, cinematography and editing by Braxton Studios.',
     ogImage: '/images/archerfield clean up.jpeg'
+  });
+});
+
+router.get('/about', (req, res) => {
+  res.render('about', {
+    ...defaults,
+    canonicalPath: '/about',
+    pageTitle: 'About Us | Braxton Studios',
+    pageDescription: 'Braxton Studios is a digital entertainment studio based in Scotland, founded by Alasdair Braxton.',
+    ogImage: '/images/scotland-header.jpg'
   });
 });
 
@@ -706,6 +716,7 @@ router.get('/sitemap.xml', (req, res) => {
     { loc: '/stories/shiny-list', priority: '0.7', changefreq: 'yearly' },
     { loc: '/stories/flatwarming-screening', priority: '0.7', changefreq: 'yearly' },
     { loc: '/stories/techscaler', priority: '0.7', changefreq: 'yearly' },
+    { loc: '/about', priority: '0.7', changefreq: 'yearly' },
     { loc: '/contact', priority: '0.7', changefreq: 'yearly' },
     { loc: '/creucast', priority: '0.6', changefreq: 'weekly' },
     // { loc: '/casting', priority: '0.6', changefreq: 'weekly' },
