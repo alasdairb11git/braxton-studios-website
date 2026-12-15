@@ -6439,7 +6439,7 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 @media (max-width: 560px) { [data-lightbox] > * { flex: 1 1 100% !important; max-width: 100% !important; } }
 .ft-gallery-grid[data-lightbox] { --tile: 3/2; }
 .adum-gallery[data-lightbox] { --tile: 9/16; }
-.adum-gallery-section, .gemini-gallery-section { background: #f0ede8; }
+.adum-gallery-section, .gemini-gallery-section, .archerfield-gallery-section { background: #f0ede8; }
 .sc-page .cs-media { background: #f0ede8; }
 .sc-page .cs-results { margin-top: 24px; }
 .sc-page .cs-results-inner { padding-top: 0; }
