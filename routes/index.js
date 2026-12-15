@@ -296,6 +296,16 @@ router.get('/showcases/archerfield', (req, res) => {
   });
 });
 
+router.get('/showcases/google-gemini', (req, res) => {
+  res.render('case-study-google-gemini', {
+    ...defaults,
+    canonicalPath: '/showcases/google-gemini',
+    pageTitle: 'Google Gemini: Braxton Studios',
+    pageDescription: 'A sponsored creator video for Google Gemini, made through the YouTube Creator Partnerships Open Call and filmed at the University of Stirling.',
+    ogImage: '/images/web/gemini-hero.webp'
+  });
+});
+
 router.get('/about', (req, res) => {
   res.render('about', {
     ...defaults,
@@ -706,6 +716,7 @@ router.get('/sitemap.xml', (req, res) => {
     { loc: '/showcases/building-brand-advocacy', priority: '0.6', changefreq: 'yearly' },
     { loc: '/showcases/adum', priority: '0.6', changefreq: 'yearly' },
     { loc: '/showcases/archerfield', priority: '0.6', changefreq: 'yearly' },
+    { loc: '/showcases/google-gemini', priority: '0.6', changefreq: 'yearly' },
     { loc: '/films/the-flatwarming', priority: '0.6', changefreq: 'yearly' },
     { loc: '/films/tedrad', priority: '0.6', changefreq: 'monthly' },
     // { loc: '/about/alasdair-braxton', priority: '0.5', changefreq: 'yearly' },
