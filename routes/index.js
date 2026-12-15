@@ -302,7 +302,7 @@ router.get('/showcases/google-gemini', (req, res) => {
     canonicalPath: '/showcases/google-gemini',
     pageTitle: 'Google Gemini: Braxton Studios',
     pageDescription: 'A sponsored creator video for Google Gemini, made through the YouTube Creator Partnerships Open Call and filmed at the University of Stirling.',
-    ogImage: '/images/web/gemini-hero.webp'
+    ogImage: '/images/web/gemini-banner.webp'
   });
 });
 

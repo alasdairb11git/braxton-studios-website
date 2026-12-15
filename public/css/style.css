@@ -6398,7 +6398,7 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 @media (max-width: 600px) { .sc-page .cs-artist-label { flex-basis: 100%; text-align: center; } }
 .sc-page .cs-artist-links { margin-top: 0; padding: 0 24px 64px; }
 
-.cs-hero-gemini .cs-hero-bg { background: url('/images/web/gemini-hero.webp') center/cover no-repeat; filter: brightness(0.9); }
+.cs-hero-gemini .cs-hero-bg { background: url('/images/web/gemini-banner.webp') center/cover no-repeat; filter: brightness(0.9); }
 .sc-page .ft-gallery { padding-top: 0; }
 
 /* Brief rows (Google Gemini showcase) */
@@ -6437,3 +6437,12 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 .gemini-gallery[data-lightbox] img { height: 100% !important; object-fit: cover; }
 @media (max-width: 900px) { .gemini-gallery[data-lightbox] > * { flex: 1 1 calc(50% - 12px) !important; max-width: calc(50% - 12px) !important; } }
 @media (max-width: 560px) { .gemini-gallery[data-lightbox] > * { flex: 1 1 100% !important; max-width: 100% !important; } }
+
+/* Gemini header: keep menu and title readable over the banner */
+.cs-hero-gemini .cs-hero-bg { filter: none; }
+.cs-hero-gemini .cs-hero-overlay {
+  background:
+    linear-gradient(to bottom, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0.4) 18%, rgba(10,10,10,0.1) 40%),
+    linear-gradient(to top, rgba(10,10,10,0.8) 0%, rgba(10,10,10,0.4) 45%, rgba(10,10,10,0.15) 75%);
+}
+.cs-hero-gemini .cs-hero-title, .cs-hero-gemini .cs-hero-sub { text-shadow: 0 1px 14px rgba(0,0,0,0.45); }
