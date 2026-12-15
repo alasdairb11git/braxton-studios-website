@@ -6438,3 +6438,6 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 @media (max-width: 900px) { [data-lightbox] > * { flex: 1 1 calc(50% - 12px) !important; max-width: calc(50% - 12px) !important; } }
 @media (max-width: 560px) { [data-lightbox] > * { flex: 1 1 100% !important; max-width: 100% !important; } }
 .ft-gallery-grid[data-lightbox] { --tile: 3/2; }
+.adum-gallery[data-lightbox] { --tile: 9/16; }
+.adum-gallery-section, .gemini-gallery-section { background: #f0ede8; }
+.sc-page .cs-media { background: #f0ede8; }

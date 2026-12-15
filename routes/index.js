@@ -271,7 +271,7 @@ router.get('/showcases/building-brand-advocacy', (req, res) => {
     ...defaults,
     canonicalPath: '/showcases/building-brand-advocacy',
     pageTitle: 'Building Brand Advocacy: Braxton Studios',
-    pageDescription: 'Braxton Studios edited 3 long-form episodes of the Building Brand Advocacy podcast for Archive House Agency and cut short-form clips from them.',
+    pageDescription: 'Braxton Studios edited the long-form episodes of the Building Brand Advocacy podcast for Archive House Agency and cut short-form clips from them.',
     ogImage: '/images/bba-podcast.jpg'
   });
 });
@@ -281,7 +281,7 @@ router.get('/showcases/adum', (req, res) => {
     ...defaults,
     canonicalPath: '/showcases/adum',
     pageTitle: 'Adum: Braxton Studios',
-    pageDescription: 'Braxton Studios handled production and cinematography of short-form content for London-based artist Adum. 1.2M+ views across TikTok, Instagram and YouTube, including 700K+ on TikTok.',
+    pageDescription: 'Braxton Studios handled production and cinematography of short-form content for London-based artist Adum. 1.2M+ views across TikTok and Instagram, including 700K+ on TikTok.',
     ogImage: '/images/adum.jpg'
   });
 });
