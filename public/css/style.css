@@ -6468,3 +6468,9 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 
 /* Showcase pages: a light page behind fading sections, so nothing dissolves out of black */
 body.sc-page { background: #f0ede8; }
+
+/* Archerfield showreel videos: same size and layout as the videos on the other showcase pages */
+.sc-page .cs-showreel-row { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 16px; max-width: 1344px; margin: 0 auto 40px; }
+.sc-page .cs-showreel-video, .sc-page .cs-showreel-video-center { flex: 1 1 calc(33.333% - 16px); max-width: calc(33.333% - 16px); width: auto; aspect-ratio: 9/16; }
+@media (max-width: 900px) { .sc-page .cs-showreel-video, .sc-page .cs-showreel-video-center { flex: 1 1 calc(50% - 12px); max-width: calc(50% - 12px); } }
+@media (max-width: 560px) { .sc-page .cs-showreel-video, .sc-page .cs-showreel-video-center { flex: 1 1 100%; max-width: 100%; } }
