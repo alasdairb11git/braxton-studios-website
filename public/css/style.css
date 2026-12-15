@@ -6465,3 +6465,6 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 .archerfield-showreel .cs-day-block p { color: #fff; }
 .archerfield-gallery-section { padding-top: 0; }
 .archerfield-showreel:nth-of-type(2) { padding-bottom: 40px; }
+
+/* Showcase pages: a light page behind fading sections, so nothing dissolves out of black */
+body.sc-page { background: #f0ede8; }
