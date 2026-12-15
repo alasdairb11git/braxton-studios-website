@@ -6474,3 +6474,7 @@ body.sc-page { background: #f0ede8; }
 .sc-page .cs-showreel-video, .sc-page .cs-showreel-video-center { flex: 1 1 calc(33.333% - 16px); max-width: calc(33.333% - 16px); width: auto; aspect-ratio: 9/16; }
 @media (max-width: 900px) { .sc-page .cs-showreel-video, .sc-page .cs-showreel-video-center { flex: 1 1 calc(50% - 12px); max-width: calc(50% - 12px); } }
 @media (max-width: 560px) { .sc-page .cs-showreel-video, .sc-page .cs-showreel-video-center { flex: 1 1 100%; max-width: 100%; } }
+
+/* Films page: film titles in the same quieter type as the showcase pages */
+.films-page .listing-card-title { font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: 20px; letter-spacing: 0; text-transform: none; }
+.films-page .listing-card-sub { font-size: 15px; letter-spacing: 0; text-transform: none; }
