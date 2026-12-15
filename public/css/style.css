@@ -6445,3 +6445,9 @@ nav.on-light .nav-request-btn { background: #0a0a0a; color: #f0ede8; }
 .sc-page .cs-results-inner { padding-top: 0; }
 .sc-page .cs-results dd { opacity: 1; font-weight: 500; }
 .sc-page .cs-results-note { margin: 14px 0 0; font-size: 13px; line-height: 1.6; opacity: 0.55; }
+
+/* Showcase videos: same width and tile sizes as the galleries */
+.sc-page .cs-media-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; max-width: 1344px; }
+.sc-page .cs-media-item { flex: 1 1 calc(33.333% - 16px); max-width: calc(33.333% - 16px); aspect-ratio: 9/16; }
+@media (max-width: 900px) { .sc-page .cs-media-item { flex: 1 1 calc(50% - 12px); max-width: calc(50% - 12px); } }
+@media (max-width: 560px) { .sc-page .cs-media-item { flex: 1 1 100%; max-width: 100%; } .sc-page .cs-media-grid { max-width: none; } }
